@@ -1,7 +1,6 @@
 package semestr1.practise11;
 
 import java.util.ArrayList;
-import java.util.List;
 
 public class practise11 {
     public static void main(String[] args) {
