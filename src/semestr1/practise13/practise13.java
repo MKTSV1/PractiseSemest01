@@ -1,8 +1,6 @@
 package semestr1.practise13;
 
 import java.util.HashMap;
-import java.util.HashSet;
-import java.util.Locale;
 import java.util.Map;
 
 public class practise13 {
